@@ -1,0 +1,93 @@
+:root {
+  --el-color-primary: #006399;
+  --el-color-primary-light-9: #cde5ff;
+  --el-color-secondary: #005db7;
+  
+  --surface: #f7f9fb;
+  --surface-container-lowest: #ffffff;
+  --surface-container-high: #e6e8ea;
+  --on-surface: #191c1e;
+  --on-surface-variant: #3f4851;
+  --outline: #6f7882;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.el-input__wrapper {
+  border-radius: 1rem;
+  height: 3rem;
+  background-color: var(--surface-container-high);
+  border: none;
+  box-shadow: none;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: none;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 2px rgba(0, 99, 153, 0.2);
+  outline: none;
+}
+
+.el-input__inner {
+  background-color: transparent;
+  color: var(--on-surface);
+  font-family: 'Manrope', sans-serif;
+}
+
+.el-input__placeholder {
+  color: var(--on-surface-variant);
+}
+
+.el-button {
+  border-radius: 9999px;
+  height: 3rem;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+}
+
+.el-button--primary {
+  background: linear-gradient(135deg, #006399 0%, #005db7 100%);
+  border: none;
+  color: #ffffff;
+}
+
+.el-button--primary:hover {
+  opacity: 0.9;
+}
+
+.el-button--primary:active {
+  transform: scale(0.98);
+}
+
+.el-card {
+  border-radius: 2rem;
+  border: none;
+  box-shadow: 0 32px 64px rgba(25, 28, 30, 0.06);
+  background-color: var(--surface-container-lowest);
+}
+
+.el-form-item__label {
+  color: var(--on-surface);
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+}
+
+.el-message-box {
+  border-radius: 1rem;
+}
+
+.el-message {
+  border-radius: 0.5rem;
+}
